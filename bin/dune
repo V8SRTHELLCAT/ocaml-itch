@@ -1,0 +1,7 @@
+(executable
+ (name main)
+ (public_name itch)
+ (package itch)
+ (libraries itch core core_unix core_unix.command_unix)
+ (preprocess
+  (pps ppx_jane)))

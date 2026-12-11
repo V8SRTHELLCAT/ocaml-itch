@@ -1,0 +1,6 @@
+(library
+ (name itch_test)
+ (libraries itch core)
+ (inline_tests)
+ (preprocess
+  (pps ppx_jane)))

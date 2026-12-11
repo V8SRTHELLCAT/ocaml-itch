@@ -1,0 +1,5 @@
+(library
+ (name itch)
+ (libraries core)
+ (preprocess
+  (pps ppx_jane)))
